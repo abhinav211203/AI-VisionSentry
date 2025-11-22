@@ -1,0 +1,23 @@
+# Virtual Env
+venv/
+.venv/
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large models
+*.pt
+*.onnx
+*.weights
+
+# VS Code
+.vscode/
+
+# Output Screenshots
+snapshots/
+
+# Env vars
+.env
